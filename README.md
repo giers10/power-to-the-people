@@ -14,3 +14,4 @@ ruby power-to-the-people.rb Username Password http://www.facebook.com/groups/you
 - If you don't run it headless every 10th or so click might get captured by Facebooks Quick-Help button.  
 Those people will not become Admins then.  
 - I added watir-scroll to prevent that, unfortunately it's buggy.  
+- Gets you banned from Facebook because it's a bot. Increase the amound of sleep-seconds to avoid that (..or use the API lel).
